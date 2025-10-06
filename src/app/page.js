@@ -1,9 +1,14 @@
 import Image from "next/image";
 import styles from "./page.module.css";
+import Head from "next/head";
 
 export default function Home() {
   return (
     <div className={styles.page}>
+      <Head>
+        <title>Hunting Coder</title>
+        <meta name="description" content="a blog for coders" />
+      </Head>
       <main className={styles.main}>
         <Image
           className={styles.logo}
